@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFC Scan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="nfc-container">
+        <div class="nfc-scan-box">
+            <img src="images/nfc-icon.png" alt="NFC Icon" class="nfc-icon">
+            <h2>Scan Your NFC Tag</h2>
+            <p id="scanStatus">Hold your device near the NFC tag</p>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            
+            <div id="tagInfo" class="hidden">
+                <p><strong>Tag ID:</strong> <span id="tagId"></span></p>
+                <p><strong>Parking Spot:</strong> <span id="parkingSpot"></span></p>
+            </div>
+            
+            <button id="confirmBtn" class="btn btn-success hidden">Confirm Parking</button>
+            
+            <div class="simulate-nfc">
+                <p>For demo purposes:</p>
+                <button id="simulateNfc" class="btn btn-secondary">Simulate NFC Tag</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/nfc.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

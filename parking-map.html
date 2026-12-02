@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Map</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Parking Map</h1>
+    </header>
+
+    <main class="parking-map-container">
+        <div class="map-image">
+            <img src="images/parking-map.png" alt="Parking Map">
+            <!-- Spots would be interactive in a real implementation -->
+            <div class="spot available" style="top: 30%; left: 20%;" data-spot="A1"></div>
+            <div class="spot occupied" style="top: 30%; left: 30%;" data-spot="A2"></div>
+            <div class="spot reserved" style="top: 30%; left: 40%;" data-spot="A3"></div>
+            <!-- More spots would be added dynamically -->
+        </div>
+
+        <div class="map-legend">
+            <div class="legend-item">
+                <span class="legend-color available"></span>
+                <span>Available</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color occupied"></span>
+                <span>Occupied</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color reserved"></span>
+                <span>Your reserved spot</span>
+            </div>
+        </div>
+
+        <div class="map-actions">
+            <button id="reserveBtn" class="btn btn-primary">Reserve This Spot</button>
+            <button id="navigateBtn" class="btn btn-success">Navigate to Spot</button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome, User!</h1>
+        <p>Current parking status</p>
+    </header>
+
+    <main class="dashboard">
+        <div class="stats-container">
+            <div class="stat-card">
+                <h3>Total Spaces</h3>
+                <p class="stat-value" id="totalSpaces">100</p>
+            </div>
+            <div class="stat-card">
+                <h3>Available</h3>
+                <p class="stat-value available" id="availableSpaces">25</p>
+            </div>
+            <div class="stat-card">
+                <h3>Occupied</h3>
+                <p class="stat-value occupied" id="occupiedSpaces">75</p>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="parking-map.html" class="btn btn-primary">Find Parking Spot</a>
+            <a href="#" class="btn btn-secondary">My Current Parking</a>
+            <a href="nfc-scan.html" class="btn btn-purple">Scan NFC Tag</a>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</html>
+</body>

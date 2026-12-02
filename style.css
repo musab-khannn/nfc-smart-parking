@@ -1,0 +1,296 @@
+:root {
+    --primary: #2196F3;
+    --primary-light: #03A9F4;
+    --secondary: #4CAF50;
+    --danger: #F44336;
+    --purple: #9C27B0;
+    --white: #FFFFFF;
+    --black: #000000;
+    --gray: #F5F5F5;
+    --dark-gray: #E0E0E0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--gray);
+}
+
+/* Common Styles */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.btn-secondary {
+    background-color: var(--primary-light);
+    color: var(--white);
+}
+
+.btn-success {
+    background-color: var(--secondary);
+    color: var(--white);
+}
+
+.btn-danger {
+    background-color: var(--danger);
+    color: var(--white);
+}
+
+.btn-purple {
+    background-color: var(--purple);
+    color: var(--white);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Login Page */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+.login-box {
+    background-color: var(--white);
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 24px;
+}
+
+.login-box h1 {
+    font-size: 24px;
+    margin-bottom: 24px;
+    color: var(--black);
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--dark-gray);
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.links {
+    margin-top: 24px;
+}
+
+.links a {
+    display: block;
+    color: var(--primary);
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+/* Dashboard */
+header {
+    padding: 16px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    gap: 8px;
+}
+
+.stat-card {
+    background-color: var(--white);
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.available {
+    color: var(--secondary);
+}
+
+.occupied {
+    color: var(--danger);
+}
+
+.action-buttons {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Parking Map */
+.parking-map-container {
+    padding: 16px;
+}
+
+.map-image {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.map-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.spot {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.spot.available {
+    background-color: var(--secondary);
+}
+
+.spot.occupied {
+    background-color: var(--danger);
+}
+
+.spot.reserved {
+    background-color: var(--primary);
+}
+
+.map-legend {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-color {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.legend-color.available {
+    background-color: var(--secondary);
+}
+
+.legend-color.occupied {
+    background-color: var(--danger);
+}
+
+.legend-color.reserved {
+    background-color: var(--primary);
+}
+
+.map-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* NFC Scan */
+.nfc-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+.nfc-scan-box {
+    background-color: var(--white);
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.nfc-icon {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 24px;
+    color: var(--primary);
+}
+
+.progress-container {
+    width: 100%;
+    height: 4px;
+    background-color: var(--dark-gray);
+    border-radius: 2px;
+    margin: 24px 0;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: var(--primary);
+    transition: width 0.3s;
+}
+
+.simulate-nfc {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--dark-gray);
+}
+
+#tagInfo {
+    text-align: left;
+    margin-top: 16px;
+    padding: 16px;
+    background-color: var(--gray);
+    border-radius: 4px;
+}
